@@ -1,0 +1,1 @@
+Un(a) terminal o consola (hardware) es un dispositivo electrónico o electromecánico que se utiliza para interactuar con un(a) computador(a). 
