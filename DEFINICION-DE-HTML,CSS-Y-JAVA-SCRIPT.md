@@ -9,7 +9,7 @@ El lenguaje de HTML funciona por medio de “etiquetas” que describen la apari
 
 ## DEFINICIÓN DE CSS
 
-Una hoja de estilo en cascada o CSS (_siglas en inglés de **cascading style sheets_**) es un lenguaje con un significado inequívoco y de usos de obligado cumplimiento,utilizado para definir y crear la presentación de un documento estructurado escrito en HTML o XML2 (y por extensión en XHTML).  
+Una hoja de estilo en cascada o CSS (_siglas en inglés de **cascading style sheets**)  es un lenguaje con un significado inequívoco y de usos de obligado cumplimiento,utilizado para definir y crear la presentación de un documento estructurado escrito en HTML o XML2 (y por extensión en XHTML).  
  El **World Wide Web Consortium (W3C)** es el encargado de formular la especificación de las hojas de estilo que servirán de estándar para los agentes de usuario o navegadores.
 
 
