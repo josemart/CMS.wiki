@@ -15,6 +15,6 @@ La aplicación cliente/servidor siempre es instalada en la computadora del clien
 ## DIFERENCIAS ENTRE EL CLIENTE Y EL SERVIDOR
 * Un servidor web es un programa que está diseñado para transferir hipertextos, páginas web o páginas HTML (HyperText Markup Language). Todo ordenador tiene un servidor o máquina, la cual está conectada a Internet para dar disponibilidad a sitios Web, cuando son solicitadas por usuarios de la red. Este ordenador o máquina, es conocido como servidor Web. Este equipo acepta las peticiones “http” del navegador Web del usuario, y entrega las páginas Web que podemos ver.
 
-El Servidor web se ejecuta continuamente en un ordenador, manteniéndose a la espera de peticiones por parte de un cliente (un navegador web) y que responde a estas peticiones adecuadamente, mediante una página web que se exhibirá en el navegador o mostrando el respectivo mensaje si se detectó algún error.  
+* El Servidor web se ejecuta continuamente en un ordenador, manteniéndose a la espera de peticiones por parte de un cliente (un navegador web) y que responde a estas peticiones adecuadamente, mediante una página web que se exhibirá en el navegador o mostrando el respectivo mensaje si se detectó algún error.  
 
-* El cliente web es aquel que esta utilizando un servidor web para descargarse información, por lo tanto cada vez que entramos en Internet y pinchamos en los enlaces estamos siendo clientes web  
+* El cliente web es aquel que esta utilizando un servidor web para descargarse información, por lo tanto cada vez que entramos en Internet y pinchamos en los enlaces estamos siendo clientes web.  
